@@ -1,34 +1,51 @@
-.app-container {
-  @apply flex flex-col min-h-screen bg-gray-50 dark:bg-gray-900;
+/* 基础样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.app-header {
-  @apply bg-white dark:bg-gray-800 shadow-sm px-6 py-4 border-b border-gray-200 dark:border-gray-700;
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-.app-main {
-  @apply flex flex-1 overflow-hidden;
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
 }
 
-.map-section {
-  @apply flex-1 relative;
+/* Mapbox 地图样式覆盖 */
+.mapboxgl-ctrl-logo {
+  display: none !important;
 }
 
-.sidebar {
-  @apply w-80 bg-white dark:bg-gray-800 border-l border-gray-200 dark:border-gray-700 p-4 overflow-y-auto;
+.mapboxgl-ctrl-attrib {
+  font-size: 10px !important;
+  background: rgba(255, 255, 255, 0.8) !important;
+  padding: 2px 4px !important;
+  border-radius: 2px !important;
 }
 
-.app-footer {
-  @apply bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700 px-6 py-3;
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
 }
 
-/* 响应式设计 */
-@media (max-width: 768px) {
-  .app-main {
-    @apply flex-col;
-  }
-  
-  .sidebar {
-    @apply w-full border-l-0 border-t;
-  }
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
 }

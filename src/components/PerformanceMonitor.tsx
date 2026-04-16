@@ -3,8 +3,8 @@ import { useMap } from '../contexts/MapContext'
 
 const PerformanceMonitor: React.FC = () => {
   const { performanceMetrics, rendererType } = useMap()
-  const [fpsHistory, setFpsHistory] = useState<number[]>([])
-  const [memoryHistory, setMemoryHistory] = useState<number[]>([])
+  const [_fpsHistory, setFpsHistory] = useState<number[]>([])
+  const [_memoryHistory, setMemoryHistory] = useState<number[]>([])
 
   useEffect(() => {
     // 模拟性能数据更新

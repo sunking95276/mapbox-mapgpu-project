@@ -46,8 +46,25 @@ mapbox-mapgpu-project/
 ## 🚀 快速开始
 
 ### 环境要求
-- Node.js 18+
+- Node.js 20+ (MapGPU 需要 WebGPU 支持)
 - npm 或 yarn
+- **WebGPU 支持**：Chrome 113+ / Edge 113+ / Firefox Nightly 支持 WebGPU
+
+### MapGPU 集成说明
+本项目使用 **mgurbuz-tr/mapgpu** (https://github.com/mgurbuz-tr/mapgpu) 作为 WebGPU 地图渲染引擎。
+
+**MapGPU 包结构：**
+- `@mapgpu/core` - 核心类型和 MapView 引擎
+- `@mapgpu/render-webgpu` - WebGPU 渲染引擎
+- `@mapgpu/layers` - 地理图层（GeoJSON, 瓦片, WMS等）
+- `@mapgpu/react` - React 组件绑定
+- `@mapgpu/terrain` - 地形和高程支持
+- `@mapgpu/tools` - 绘图和测量工具
+
+**集成策略：**
+1. **混合渲染**：Mapbox GL JS 用于基础地图，MapGPU 用于高性能图层
+2. **渐进式增强**：检测 WebGPU 支持，自动降级到 WebGL
+3. **模块化加载**：按需加载 MapGPU 组件，减少初始包大小
 - Git
 
 ### 安装依赖

@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest'
-import { checkWebGPUSupport, calculateDistance, formatFileSize } from '../src/utils/webgpu'
+import { checkWebGPUSupport, calculateDistance, formatFileSize } from '../../src/utils/webgpu'
 
 describe('工具函数测试', () => {
   describe('checkWebGPUSupport', () => {

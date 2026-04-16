@@ -55,19 +55,5 @@
   }
   body {
     @apply bg-background text-foreground;
-    font-feature-settings: "rlig" 1, "calt" 1;
   }
-}
-
-/* 地图相关样式 */
-.map-container {
-  @apply w-full h-full relative;
-}
-
-.map-controls {
-  @apply absolute top-4 right-4 z-10 bg-white dark:bg-gray-800 rounded-lg shadow-lg p-4 space-y-2;
-}
-
-.map-layer-control {
-  @apply flex items-center space-x-2 p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded;
 }

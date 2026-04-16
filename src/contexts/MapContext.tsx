@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, ReactNode } from 'react'
-import mapboxgl from 'mapbox-gl'
+// import mapboxgl from 'mapbox-gl'  // 暂时注释，避免未使用警告
 
 export type RendererType = 'webgpu' | 'webgl' | 'canvas'
 
